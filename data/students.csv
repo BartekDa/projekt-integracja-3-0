@@ -1,0 +1,4 @@
+source_id;first_name;last_name;email;course_category;status;registered_at
+EXT-1001;Anna;Kowalska;anna.kowalska@example.com;B;active;2026-10-15
+EXT-1002;Piotr;Nowak;piotr.nowak@example.com;A;completed;2026-09-02
+EXT-1003;Maja;Wiśniewska;maja.wisniewska@example.com;C;active;2026-11-20
