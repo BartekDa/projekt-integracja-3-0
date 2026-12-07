@@ -1,5 +1,3 @@
-PRAGMA foreign_keys = ON;
-
 CREATE TABLE IF NOT EXISTS students (
     source_id TEXT PRIMARY KEY,
     first_name TEXT NOT NULL,
@@ -12,5 +10,3 @@ CREATE TABLE IF NOT EXISTS students (
     registered_at TEXT NOT NULL,
     imported_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
-
-CREATE INDEX IF NOT EXISTS idx_students_status ON students(status);

@@ -1,5 +1,4 @@
-__pycache__/
-*.py[cod]
+target/
 data/*.db
 data/*.db-journal
 data/*.db-shm
